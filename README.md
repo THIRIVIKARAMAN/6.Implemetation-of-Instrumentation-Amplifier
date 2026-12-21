@@ -34,19 +34,19 @@ The output of Instumentation amplifier is given by
 
 
   **CIRCUIT DIAGRAM**
-<img width="1599" height="1039" alt="image" src="https://github.com/user-attachments/assets/40d0abb0-91a2-4783-b345-9b692364f9dc" />
+<img width="700" alt="exp6-circuit" src="exp6-circuit.jpg" />
 
 
   **MODEL GRAPH:**
-<img width="1475" height="1080" alt="image" src="https://github.com/user-attachments/assets/4e87a6b9-3236-4335-bc23-ec237659b767" />
+<img width="700" alt="exp6-model-graph" src="exp6-model-graph.jpg" />
 
 
   **TABULATION:**
- <img width="1566" height="1080" alt="image" src="https://github.com/user-attachments/assets/6498a9ec-67ac-4025-8c22-e8423606a73a" />
+ <img width="700" alt="exp6-tabulation" src="exp6-tabulation.jpg" />
 
 
 **MODEL CALCULATION:**
-<img width="1457" height="301" alt="image" src="https://github.com/user-attachments/assets/9d395a84-feba-485c-ae36-52098ecfe3ce" />
+<img width="700" alt="exp6-calculation" src="exp6-calculation.jpg" />
 
 **GRAPH:**
 <img width="700" alt="instrumentation amplifier graph" src="image.png" />
